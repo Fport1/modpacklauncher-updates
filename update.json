@@ -1,10 +1,10 @@
 {
-  "version": "1.12.4",
+  "version": "1.12.5",
   "releaseNotes": "Nueva version disponible.",
   "date": "2026-12-13",
   "files": {
-    "win32": "https://github.com/Fport1/modpacklauncher-updates/releases/download/v1.12.4/ModpackLauncher-Setup-1.12.4.exe",
-    "darwin": "https://github.com/Fport1/modpacklauncher-updates/releases/download/v1.12.4/ModpackLauncher-1.12.4.dmg",
-    "linux": "https://github.com/Fport1/modpacklauncher-updates/releases/download/v1.12.4/ModpackLauncher-1.12.4.AppImage"
+    "win32": "https://github.com/Fport1/modpacklauncher-updates/releases/download/v1.12.5/ModpackLauncher-Setup-1.12.5.exe",
+    "darwin": "https://github.com/Fport1/modpacklauncher-updates/releases/download/v1.12.5/ModpackLauncher-1.12.5.dmg",
+    "linux": "https://github.com/Fport1/modpacklauncher-updates/releases/download/v1.12.5/ModpackLauncher-1.12.5.AppImage"
   }
 }
